@@ -15,7 +15,7 @@ ROUTES = {
     "": ("", "PortShunt 多端口代理"),
     "en/": ("en/", "PortShunt for Windows and macOS"),
     "demo/": ("#demo", "多端口代理分流演示"),
-    "en/demo/": ("en/#setup", "Set up a proxy port per browser profile"),
+    "en/demo/": ("en/#demo", "See how two browser profiles use separate proxy ports"),
     "guides/": ("#guide", "多端口代理快速上手"),
     "guides/browser-profile-proxy/": ("browser-proxy/", "为不同浏览器环境设置代理"),
     "guides/macos-multi-port-proxy/": ("macos/", "在 Mac 上安装和设置 PortShunt"),
@@ -26,8 +26,9 @@ ROUTES = {
 BOOKMARKS = {
     "": {"download": "download", "features": "features", "guides": "guide",
          "screenshot": "features", "one": "demo", "many": "demo", "video-title": "demo"},
-    "en/": {"download": "download", "features": "setup", "guides": "setup",
-            "screenshot": "setup", "one": "setup", "many": "setup", "video-title": "setup"},
+    # 英文版的功能预览和分流演示各有独立章节，只有上手指南使用不同的章节名。
+    "en/": {"download": "download", "features": "features", "guides": "setup",
+            "screenshot": "features", "one": "demo", "many": "demo", "video-title": "demo"},
 }
 
 
